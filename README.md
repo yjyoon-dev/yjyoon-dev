@@ -12,9 +12,9 @@ I'm a software developer interested in
 
 And my career so far
 
-<p> <img width="24" src="https://yjyoon.dev/assets/img_naver.png"> <b>NAVER</b> - Android Developer <i><sub>(2023.12 ~ current)</sub></i>
-<p> <img width="24" src="https://yjyoon.dev/assets/img_kakaobrain.png"> <b>KakaoBrain</b> - Android Developer Intern <i><sub>(2023.06 ~ 2023.08)</sub></i></img></p>
-<p> <img width="24" src="https://yjyoon.dev/assets/img_neurosky.png"> <b>NeuroSky</b> - Android Developer Intern <i><sub>(2022.09 ~ 2022.12)</sub></i></img></p>
+<p> <img width="32" src="https://yjyoon.dev/assets/img_naver.png"> <b>NAVER</b> - Android Developer <i><sub>(2023.12 ~ current)</sub></i>
+<p> <img width="32" src="https://yjyoon.dev/assets/img_kakaobrain.png"> <b>KakaoBrain</b> - Android Developer Intern <i><sub>(2023.06 ~ 2023.08)</sub></i></img></p>
+<p> <img width="32" src="https://yjyoon.dev/assets/img_neurosky.png"> <b>NeuroSky</b> - Android Developer Intern <i><sub>(2022.09 ~ 2022.12)</sub></i></img></p>
 
 <br>
 
